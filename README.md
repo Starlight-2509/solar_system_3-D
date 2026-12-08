@@ -3,7 +3,7 @@
 
 An interactive 3D Solar System built with **Three.js**, featuring real NASA planet textures, 3D orbital & axial tilts, an asteroid belt, verified NASA data cards, and a **True Scale** comparison mode.
 
-🚀 **[Play Live Demo][(https://solarsystem3d-ochre.vercel.app)**
+🚀 **[Play Live Demo](https://solarsystem3d-ochre.vercel.app)**
 
 ## ✨ Highlights
 - **NASA Planet Textures:** Sun, all 8 planets, Earth's clouds & Moon, and Saturn's rings.
